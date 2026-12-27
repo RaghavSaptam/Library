@@ -14,3 +14,7 @@ function addBookToLibrary(title, author, pages, read){
 
 addBookToLibrary("Atomic Habits", "James Clear", 320, false);
 addBookToLibrary("Dune", "Frank Herbert", 412, true);
+
+function display(){
+
+}

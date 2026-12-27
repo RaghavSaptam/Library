@@ -8,4 +8,34 @@ html,
 body {
   height: 100%;
   width: 100%;
+  background-color: rgb(222, 216, 216);
+}
+
+header{
+  padding: 10px;
+  height: 50px;
+  display: flex;
+  justify-content: space-around;
+  border-bottom: 1px solid black;
+}
+
+#new{
+  width: 100px;
+  border-radius: 5px;
+}
+
+main{
+  padding: 20px;
+  margin: 0 auto;
+  width: 1000px;
+  display: grid;
+  grid-template-columns: 300px 300px 300px;
+  gap: 20px;
+}
+
+.card{
+  border: 2px solid blue;
+  max-width: 300px;
+  min-width: 250px;
+  padding: 5px;
 }
