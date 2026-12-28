@@ -14,7 +14,26 @@ function addBookToLibrary(title, author, pages, read){
 
 addBookToLibrary("Atomic Habits", "James Clear", 320, false);
 addBookToLibrary("Dune", "Frank Herbert", 412, true);
+addBookToLibrary("Dune", "Frank Herbert", 412, true);
 
 function display(){
+    myLibrary.forEach((item) => {
+        const container = document.createElement("div");
+        container.classList = "card";
 
+        const content = `
+        <div class="card">
+            <h2>${item.title}</h2>
+            <h3>${item.author}</h3>
+            <p>${item.pages}</p>
+            <p>${item.read}</p>
+            <button>Remove</button>
+            <button>Not Read Yet</button>
+        </div>
+        `;
+
+        cont.innerHTML += content;
+    })
 }
+
+display();
