@@ -10,6 +10,23 @@
     <header>
       <h1>My Library</h1>
       <button id="new">New Book</button>
+      <dialog id="newBook">
+        <h2>Add a new book</h2>
+        <form action="">
+          <label for="title">Title</label><br>
+          <input type="text" id="title" name="title"><br>
+          <label for="author">Author</label><br>
+          <input type="text" id="author" name="author"><br>
+          <label for="pages">Pages</label><br>
+          <input type="number" name="pages" id="pages"><br>
+          <div>
+            <input type="checkbox" name="read" id="read">
+            <label for="read">Read</label>
+          </div>
+        </form>
+        <button id="close">Cancel</button>
+        <button id="add">Add Book</button>
+      </dialog>
     </header>
 
     <main id="cont">

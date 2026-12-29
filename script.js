@@ -14,7 +14,7 @@ function addBookToLibrary(title, author, pages, read){
 
 addBookToLibrary("Atomic Habits", "James Clear", 320, false);
 addBookToLibrary("Dune", "Frank Herbert", 412, true);
-addBookToLibrary("Dune", "Frank Herbert", 412, true);
+addBookToLibrary("The Mountain is You", "Brianna", 241, true);
 
 function display(){
     myLibrary.forEach((item) => {
@@ -25,7 +25,7 @@ function display(){
         <div class="card">
             <h2>${item.title}</h2>
             <h3>${item.author}</h3>
-            <p>${item.pages}</p>
+            <p>${item.pages} pages</p>
             <p>${item.read}</p>
             <button>Remove</button>
             <button>Not Read Yet</button>
@@ -37,3 +37,13 @@ function display(){
 }
 
 display();
+
+const dialog = document.getElementById("newBook");
+document.getElementById("new").addEventListener("click", () => {
+    dialog.style.display = "block";
+    dialog.showModal();
+});
+document.getElementById("close").addEventListener("click", () => {
+    dialog.close();
+    dialog.style.display = "none";
+});
