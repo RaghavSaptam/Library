@@ -41,17 +41,16 @@ main{
   padding: 5px;
 }
 
+dialog{
+  margin: auto auto;
+}
+
 #newBook{
   height: 350px;
   width: 350px;
-  display: grid;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
   display: none;
 }
 
 #newBook form{
   display: grid;
-  justify-content: center;
 }

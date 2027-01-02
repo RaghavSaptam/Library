@@ -17,6 +17,8 @@ addBookToLibrary("Dune", "Frank Herbert", 412, true);
 addBookToLibrary("The Mountain is You", "Brianna", 241, true);
 
 function display(){
+    cont.innerHTML = "";
+
     myLibrary.forEach((item) => {
         const container = document.createElement("div");
         container.classList = "card";
@@ -47,3 +49,20 @@ document.getElementById("close").addEventListener("click", () => {
     dialog.close();
     dialog.style.display = "none";
 });
+
+const data = document.querySelector("#id-add");
+data.addEventListener("click", dataEnter);
+
+function dataEnter(event){
+    event.preventDefault();
+    let title = document.getElementById("title");
+    let author = document.getElementById("author");
+    let pages = document.getElementById("pages");
+    let read = document.getElementById("read");
+    // console.log(title.value);
+    // console.log(author.value);
+    // console.log(pages.value);
+    // console.log(read.value);
+    addBookToLibrary(title.value, author.value, pages.value, read.value);
+    display();
+}
